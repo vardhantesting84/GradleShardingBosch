@@ -1,0 +1,6 @@
+task playwrightShardTest(type:Exec){
+    // commandLine 'bash', '-c', 'npx playwright test --shard=1/4 --headed && npx playwright test --shard=2/4 --headed'+
+    //                       '&& npx playwright test --shard=3/4 --headed && npx playwright test --shard=4/4 --headed'
+
+    commandLine 'bash', '-c', 'npx playwright test --shard=1/2 && npx playwright test --shard=2/2'
+}
